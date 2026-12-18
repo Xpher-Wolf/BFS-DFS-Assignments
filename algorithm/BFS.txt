@@ -1,0 +1,23 @@
+ALGORITHM: BREADTH FIRST SEARCH (BFS)
+
+START
+
+1. Initialize all vertices as unvisited.
+2. Create an empty queue.
+3. Select the starting vertex.
+4. Mark the starting vertex as visited.
+5. Insert the starting vertex into the queue.
+
+6. WHILE the queue is not empty:
+      a. Remove the front vertex from the queue.
+      b. Display the vertex.
+      c. Find all adjacent vertices.
+      d. FOR each adjacent vertex:
+            IF it is unvisited:
+                i. Mark it as visited.
+               ii. Insert it into the queue.
+      e. END FOR
+
+7. END WHILE
+
+STOP

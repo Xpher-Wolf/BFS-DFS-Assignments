@@ -1,0 +1,22 @@
+ALGORITHM: DEPTH FIRST SEARCH (DFS)
+
+START
+
+1. Initialize all vertices as unvisited.
+2. Create an empty stack.
+3. Select the starting vertex.
+4. Push the starting vertex onto the stack.
+
+5. WHILE the stack is not empty:
+      a. Remove the top vertex from the stack.
+      b. IF the vertex is unvisited:
+            i. Mark it as visited.
+           ii. Display the vertex.
+          iii. Find all adjacent vertices.
+           iv. Push all unvisited adjacent vertices
+               onto the stack.
+      c. END IF
+
+6. END WHILE
+
+STOP
